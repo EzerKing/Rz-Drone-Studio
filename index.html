@@ -426,27 +426,24 @@ svg{display:block;}
  
 /* ============================= PORTFOLIO ============================= */
 .portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
-.slate-card{
-  position:relative;aspect-ratio:4/3;border-radius:var(--radius);overflow:hidden;
-  background:var(--panel);border:1px solid var(--line);
-  display:flex;flex-direction:column;
-  transition:transform .4s var(--ease),border-color .4s var(--ease);
-}
-.slate-card:hover{transform:translateY(-4px);border-color:var(--lime-dim);}
 .slate-stripe{
   height:16px;flex-shrink:0;
   background:repeating-linear-gradient(45deg,var(--ink) 0 10px,var(--lime) 10px 20px);
 }
-.slate-body{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:20px;text-align:center;}
-.slate-cat{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.1em;color:var(--paper);text-transform:uppercase;}
-.slate-play{
-  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
-  display:flex;align-items:center;justify-content:center;color:var(--mist);
-  transition:color .3s,border-color .3s;
+.video-card{
+  border-radius:var(--radius);overflow:hidden;
+  background:var(--panel);border:1px solid var(--line);
+  display:flex;flex-direction:column;
+  transition:border-color .4s var(--ease);
 }
-.slate-card:hover .slate-play{color:var(--lime);border-color:var(--lime-dim);}
-.slate-play .icon{width:16px;height:16px;}
-.slate-status{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.06em;color:var(--mist-dim);text-transform:uppercase;}
+.video-card:hover{border-color:var(--lime-dim);}
+.video-title{
+  font-family:var(--font-display);font-weight:600;font-size:1.05rem;
+  letter-spacing:.01em;line-height:1.3;color:var(--paper);
+  padding:18px 20px 14px;
+}
+.video-frame{aspect-ratio:16/9;background:#000;margin-top:auto;}
+.video-frame video{display:block;width:100%;height:100%;object-fit:contain;background:#000;}
  
 .portfolio-more{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:44px;}
  
@@ -863,58 +860,70 @@ footer{border-top:1px solid var(--line-soft);padding:72px 0 32px;}
     <div class="section-head reveal">
       <span class="eyebrow"><span class="dot dot-lime"></span>Portofoliu</span>
       <h2 class="section-title">Lucrările noastre</h2>
-      <p class="lead">Portofoliul video este actualizat constant. Până apar materialele aici, poți vedea filmările noastre recente direct pe rețelele sociale.</p>
+      <p class="lead">Câteva dintre proiectele noastre recente, pe categorii. Portofoliul este actualizat constant, iar mai multe filmări găsești pe rețelele sociale.</p>
     </div>
  
     <div class="portfolio-grid">
-      <div class="slate-card reveal">
+      <article class="video-card reveal">
         <div class="slate-stripe"></div>
-        <div class="slate-body">
-          <span class="slate-cat">Imobiliare</span>
-          <span class="slate-play"><svg class="icon" viewBox="0 0 24 24"><path d="M9 6l10 6-10 6z"/></svg></span>
-          <span class="slate-status">Materiale în curând</span>
+        <h3 class="video-title">Filmări pentru afaceri - Albine</h3>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata" poster="https://res.cloudinary.com/sxwey1bx/video/upload/so_30p,w_960,c_limit,q_auto/v1794084161/Albine_Prezentare.jpg" aria-label="Filmări pentru afaceri - Albine">
+            <source src="https://res.cloudinary.com/sxwey1bx/video/upload/v1794084161/Albine_Prezentare.mp4" type="video/mp4">
+            Browserul tău nu poate reda acest videoclip.
+          </video>
         </div>
-      </div>
-      <div class="slate-card reveal">
+      </article>
+      <article class="video-card reveal">
         <div class="slate-stripe"></div>
-        <div class="slate-body">
-          <span class="slate-cat">Evenimente</span>
-          <span class="slate-play"><svg class="icon" viewBox="0 0 24 24"><path d="M9 6l10 6-10 6z"/></svg></span>
-          <span class="slate-status">Materiale în curând</span>
+        <h3 class="video-title">Inspecții acoperiș &amp; clădiri</h3>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata" poster="https://res.cloudinary.com/sxwey1bx/video/upload/so_30p,w_960,c_limit,q_auto/v1794084150/inspectie_acoperis.jpg" aria-label="Inspecții acoperiș &amp; clădiri">
+            <source src="https://res.cloudinary.com/sxwey1bx/video/upload/v1794084150/inspectie_acoperis.mp4" type="video/mp4">
+            Browserul tău nu poate reda acest videoclip.
+          </video>
         </div>
-      </div>
-      <div class="slate-card reveal">
+      </article>
+      <article class="video-card reveal">
         <div class="slate-stripe"></div>
-        <div class="slate-body">
-          <span class="slate-cat">Auto</span>
-          <span class="slate-play"><svg class="icon" viewBox="0 0 24 24"><path d="M9 6l10 6-10 6z"/></svg></span>
-          <span class="slate-status">Materiale în curând</span>
+        <h3 class="video-title">Evenimente - Nuntă</h3>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata" poster="https://res.cloudinary.com/sxwey1bx/video/upload/so_30p,w_960,c_limit,q_auto/v1794084147/Nunta_Eveniment.jpg" aria-label="Evenimente - Nuntă">
+            <source src="https://res.cloudinary.com/sxwey1bx/video/upload/v1794084147/Nunta_Eveniment.mp4" type="video/mp4">
+            Browserul tău nu poate reda acest videoclip.
+          </video>
         </div>
-      </div>
-      <div class="slate-card reveal">
+      </article>
+      <article class="video-card reveal">
         <div class="slate-stripe"></div>
-        <div class="slate-body">
-          <span class="slate-cat">Afaceri</span>
-          <span class="slate-play"><svg class="icon" viewBox="0 0 24 24"><path d="M9 6l10 6-10 6z"/></svg></span>
-          <span class="slate-status">Materiale în curând</span>
+        <h3 class="video-title">Filmări auto - Prezentare mașină</h3>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata" poster="https://res.cloudinary.com/sxwey1bx/video/upload/so_30p,w_960,c_limit,q_auto/v1794084146/Prezentare_masina.jpg" aria-label="Filmări auto - Prezentare mașină">
+            <source src="https://res.cloudinary.com/sxwey1bx/video/upload/v1794084146/Prezentare_masina.mp4" type="video/mp4">
+            Browserul tău nu poate reda acest videoclip.
+          </video>
         </div>
-      </div>
-      <div class="slate-card reveal">
+      </article>
+      <article class="video-card reveal">
         <div class="slate-stripe"></div>
-        <div class="slate-body">
-          <span class="slate-cat">Cereri în căsătorie</span>
-          <span class="slate-play"><svg class="icon" viewBox="0 0 24 24"><path d="M9 6l10 6-10 6z"/></svg></span>
-          <span class="slate-status">Materiale în curând</span>
+        <h3 class="video-title">Cereri în căsătorie</h3>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata" poster="https://res.cloudinary.com/sxwey1bx/video/upload/so_30p,w_960,c_limit,q_auto/v1794084144/CerereCasatorie_Rzdrone.jpg" aria-label="Cereri în căsătorie">
+            <source src="https://res.cloudinary.com/sxwey1bx/video/upload/v1794084144/CerereCasatorie_Rzdrone.mp4" type="video/mp4">
+            Browserul tău nu poate reda acest videoclip.
+          </video>
         </div>
-      </div>
-      <div class="slate-card reveal">
+      </article>
+      <article class="video-card reveal">
         <div class="slate-stripe"></div>
-        <div class="slate-body">
-          <span class="slate-cat">Inspecții</span>
-          <span class="slate-play"><svg class="icon" viewBox="0 0 24 24"><path d="M9 6l10 6-10 6z"/></svg></span>
-          <span class="slate-status">Materiale în curând</span>
+        <h3 class="video-title">Imobiliare - Prezentare Video</h3>
+        <div class="video-frame">
+          <video controls playsinline preload="metadata" poster="https://res.cloudinary.com/sxwey1bx/video/upload/so_30p,w_960,c_limit,q_auto/v1794084120/M99_Video_Prezentare.jpg" aria-label="Imobiliare - Prezentare Video">
+            <source src="https://res.cloudinary.com/sxwey1bx/video/upload/v1794084120/M99_Video_Prezentare.mp4" type="video/mp4">
+            Browserul tău nu poate reda acest videoclip.
+          </video>
         </div>
-      </div>
+      </article>
     </div>
  
     <div class="portfolio-more">
@@ -1203,6 +1212,37 @@ footer{border-top:1px solid var(--line-soft);padding:72px 0 32px;}
   } else {
     Array.prototype.forEach.call(revealEls, function(el){ el.classList.add('is-visible'); });
   }
+ 
+  // Portfolio videos: one plays at a time + fallback preview if the Cloudinary poster fails
+  var portfolioVideos = document.querySelectorAll('.video-frame video');
+  Array.prototype.forEach.call(portfolioVideos, function(v){
+    var previewAt = null;
+ 
+    var posterUrl = v.getAttribute('poster');
+    if (posterUrl){
+      var probe = new Image();
+      probe.onerror = function(){
+        v.removeAttribute('poster');
+        var seek = function(){
+          if (!isFinite(v.duration) || v.currentTime > 0) return;
+          v.addEventListener('seeked', function(){ previewAt = v.currentTime; }, { once: true });
+          v.currentTime = v.duration * 0.3;
+        };
+        if (v.readyState >= 1) seek();
+        else v.addEventListener('loadedmetadata', seek, { once: true });
+      };
+      probe.src = posterUrl;
+    }
+ 
+    v.addEventListener('play', function(){
+      // start from the beginning if we only showed a preview frame
+      if (previewAt !== null && Math.abs(v.currentTime - previewAt) < 0.1) v.currentTime = 0;
+      previewAt = null;
+      Array.prototype.forEach.call(portfolioVideos, function(other){
+        if (other !== v) other.pause();
+      });
+    });
+  });
 })();
 </script>
  
