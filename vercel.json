@@ -1,3 +1,16 @@
 {
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/:path((?!google[a-zA-Z0-9]+\\.html$).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "rz-drone-studio-ssfv\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://www.filmaredronabrasov.ro/:path",
+      "permanent": true
+    }
+  ]
 }
