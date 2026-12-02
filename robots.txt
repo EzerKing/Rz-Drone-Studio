@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rz-drone-studio-ssfv.vercel.app/sitemap.xml
